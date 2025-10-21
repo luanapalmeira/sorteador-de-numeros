@@ -1,4 +1,4 @@
-Sorteador de números 
+## Sorteador de números 
 
 Projeto de sorteador de números criado com base em estudos de lógica de programação com JavaScript.
 
